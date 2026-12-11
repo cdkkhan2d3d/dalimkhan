@@ -32,12 +32,14 @@ a{text-decoration:none}
 <main>
 <h2>আমাদের ডিজাইন সার্ভিস</h2>
 <div class="grid">
-<div class="item"><h3>2D Door</h3><p>2D Door Design</p></div>
-<div class="item"><h3>3D Door</h3><p>3D Door Design</p></div>
-<div class="item"><h3>2D Bed</h3><p>2D Bed Design</p></div>
-<div class="item"><h3>3D Bed</h3><p>3D Bed Design</p></div>
-<div class="item"><h3>Jali</h3><p>Jali Design</p></div>
-<div class="item"><h3>Curving</h3><p>Curving Design</p></div>
+<a href="#" style="background:#1769aa;color:white;padding:20px;text-align:center;border-radius:12px">2D DOOR</a>
+<a href="#" style="background:#d93636;color:white;padding:20px;text-align:center;border-radius:12px">3D DOOR</a>
+<a href="CDK%20BED-02.png.jpg" style="background:#168447;color:white;padding:20px;text-align:center;border-radius:12px">2D BED</a>
+<a href="#" style="background:#ed821c;color:white;padding:20px;text-align:center;border-radius:12px">3D BED</a>
+<a href="#" style="background:#7439a8;color:white;padding:20px;text-align:center;border-radius:12px">JALI</a>
+<a href="#" style="background:#df478b;color:white;padding:20px;text-align:center;border-radius:12px">CURVING</a>
+<a href="#" style="background:#159eb5;color:white;padding:20px;text-align:center;border-radius:12px">KHUTI</a>
+<a href="#" style="background:#444;color:white;padding:20px;text-align:center;border-radius:12px">CHUKHAT</a>
 </div>
 <div class="contact">
 <h2>যোগাযোগ করুন</h2>
