@@ -4,88 +4,49 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CDK2D3D | সিডিকে টুডি থ্রিডি সেল</title>
+<title>CDK CNC DESIGN SELLS</title>
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#f3f7f3;
- color:#222;
- text-align:center;
-}
-header{
- background:#087a36;
- color:white;
- padding:35px 15px;
-}
-h1{font-size:34px;margin:5px}
-header p{font-size:18px}
-nav{background:#075c2b;padding:14px}
-nav a{color:white;text-decoration:none;margin:10px}
-main{padding:30px 15px}
-.card{
- background:white;
- max-width:650px;
- margin:20px auto;
- padding:25px;
- border-radius:12px;
- box-shadow:0 3px 12px #ccc;
-}
-h2{color:#087a36}
-.btn{
- display:inline-block;
- background:#087a36;
- color:white;
- padding:12px 25px;
- text-decoration:none;
- border-radius:7px;
- margin:8px;
-}
-footer{
- background:#075c2b;
- color:white;
- padding:20px;
- margin-top:30px;
-}
+body{margin:0;background:#f1f5f2;font-family:Arial,sans-serif}
+header{background:#087d32;color:white;text-align:center;padding:25px 10px}
+header h1{font-size:27px;margin:0}
+header p{margin:10px 0 0}
+h2{text-align:center;color:#087d32}
+main{padding:15px;max-width:900px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.item{background:white;padding:12px;border-radius:12px;text-align:center;box-shadow:0 2px 8px #ccc}
+.item h3{color:#087d32}
+.item p{color:#555}
+button{background:#087d32;color:white;border:0;padding:12px 18px;border-radius:7px;font-size:15px}
+.contact{text-align:center;padding:25px}
+footer{background:#087d32;color:white;text-align:center;padding:18px}
+a{text-decoration:none}
 </style>
 </head>
 <body>
-
 <header>
-<h1>CDK2D3D</h1>
+<h1>CDK CNC DESIGN SELLS</h1>
 <p>সিডিকে টুডি থ্রিডি সেল</p>
-<p>Welcome to Our Website</p>
+<p>Welcome to Our Design World</p>
 </header>
-
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<main id="home">
-<div class="card">
-<h2>আমাদের ওয়েবসাইটে স্বাগতম</h2>
-<p>2D & 3D Design, CNC Design এবং ডিজিটাল সেবার জন্য আমাদের সঙ্গে থাকুন।</p>
+<main>
+<h2>আমাদের ডিজাইন সার্ভিস</h2>
+<div class="grid">
+<div class="item"><h3>2D Door</h3><p>2D Door Design</p></div>
+<div class="item"><h3>3D Door</h3><p>3D Door Design</p></div>
+<div class="item"><h3>2D Bed</h3><p>2D Bed Design</p></div>
+<div class="item"><h3>3D Bed</h3><p>3D Bed Design</p></div>
+<div class="item"><h3>Jali</h3><p>Jali Design</p></div>
+<div class="item"><h3>Curving</h3><p>Curving Design</p></div>
 </div>
-
-<div class="card" id="about">
-<h2>About Us</h2>
-<p>CDK2D3D — সিডিকে টুডি থ্রিডি সেল।</p>
-<p>আপনার ডিজাইন ও সৃজনশীলতার বিশ্বস্ত ঠিকানা।</p>
-</div>
-
-<div class="card" id="contact">
-<h2>যোগাযোগ</h2>
-<p>আমাদের সঙ্গে যোগাযোগ করতে নিচের বাটনে ক্লিক করুন।</p>
-<a class="btn" href="https://wa.me/" target="_blank">WhatsApp</a>
+<div class="contact">
+<h2>যোগাযোগ করুন</h2>
+<p>আপনার পছন্দের ডিজাইনের জন্য যোগাযোগ করুন।</p>
+<a href="https://wa.me/8801748205007">
+<button>WhatsApp যোগাযোগ</button>
+</a>
 </div>
 </main>
-
-<footer>
-<p>© 2026 CDK2D3D. All Rights Reserved.</p>
-</footer>
-
+<footer>© 2026 CDK CNC DESIGN SELLS</footer>
 </body>
 </html>
