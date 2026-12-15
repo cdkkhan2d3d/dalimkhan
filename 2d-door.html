@@ -71,6 +71,16 @@ let message = "Hello CDK CNC DESIGN SELLS, I want to order 2D Door Design " + nu
 window.open("https://wa.me/8801859890526?text=" + encodeURIComponent(message),"_blank");
 }
 </script>
+<script>
+document.querySelectorAll(".design-item button").forEach((btn, i) => {
+  btn.style.display = "inline-block";
+  btn.style.visibility = "visible";
+});
 
+document.querySelectorAll(".price").forEach(p => {
+  p.style.display = "block";
+  p.style.visibility = "visible";
+});
+</script>
 </body>
 </html>
