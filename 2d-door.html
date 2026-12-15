@@ -3,59 +3,19 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2D DOOR - CDK CNC DESIGN SELLS</title>
-
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f2f2f2;
-  text-align: center;
-}
-
-header {
-  background: #123b25;
-  color: white;
-  padding: 20px;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 15px;
-  padding: 15px;
-}
-
-.design-item {
-  background: white;
-  padding: 10px;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px #999;
-}
-
-.design-item img {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-}
-
-.design-item p {
-  font-weight: bold;
-}
-
-.view-btn, .back-btn {
-  display: inline-block;
-  margin: 10px;
-  padding: 10px 20px;
-  background: #1769aa;
-  color: white;
-  text-decoration: none;
-  border-radius: 6px;
-}
+body{margin:0;font-family:Arial;background:#f2f2f2;text-align:center}
+header{background:#123b25;color:white;padding:20px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;padding:15px}
+.design-item{background:white;padding:12px;border-radius:10px;box-shadow:0 2px 8px #999}
+.design-item img{width:100%;height:220px;object-fit:contain}
+.price{color:#168447;font-size:22px;font-weight:bold}
+button{background:#168447;color:white;border:0;padding:12px 22px;border-radius:7px;font-size:16px;cursor:pointer}
+.back{display:inline-block;margin:20px;background:#1769aa;color:white;padding:12px 22px;text-decoration:none;border-radius:7px}
 </style>
 </head>
-
 <body>
 
 <header>
@@ -67,38 +27,50 @@ header {
 <div class="gallery">
 
 <div class="design-item">
-<img src="2d-door-01.jpg" alt="2D Door 01">
-<p>Design 01</p>
-<a class="view-btn" href="2d-door-01.jpg" target="_blank">View Design</a>
+<img src="2d-door-01.jpg" alt="Design 01">
+<h3>Design 01</h3>
+<p class="price">৳95 BDT</p>
+<button onclick="order(1,95)">Order Now</button>
 </div>
 
 <div class="design-item">
-<img src="2d-door-02.jpg" alt="2D Door 02">
-<p>Design 02</p>
-<a class="view-btn" href="2d-door-02.jpg" target="_blank">View Design</a>
+<img src="2d-door-02.jpg" alt="Design 02">
+<h3>Design 02</h3>
+<p class="price">৳175 BDT</p>
+<button onclick="order(2,175)">Order Now</button>
 </div>
 
 <div class="design-item">
-<img src="2d-door-03.jpg" alt="2D Door 03">
-<p>Design 03</p>
-<a class="view-btn" href="2d-door-03.jpg" target="_blank">View Design</a>
+<img src="2d-door-03.jpg" alt="Design 03">
+<h3>Design 03</h3>
+<p class="price">৳95 BDT</p>
+<button onclick="order(3,95)">Order Now</button>
 </div>
 
 <div class="design-item">
-<img src="2d-door-04.jpg" alt="2D Door 04">
-<p>Design 04</p>
-<a class="view-btn" href="2d-door-04.jpg" target="_blank">View Design</a>
+<img src="2d-door-04.jpg" alt="Design 04">
+<h3>Design 04</h3>
+<p class="price">৳145 BDT</p>
+<button onclick="order(4,145)">Order Now</button>
 </div>
 
 <div class="design-item">
-<img src="2d-door-05.jpg" alt="2D Door 05">
-<p>Design 05</p>
-<a class="view-btn" href="2d-door-05.jpg" target="_blank">View Design</a>
+<img src="2d-door-05.jpg" alt="Design 05">
+<h3>Design 05</h3>
+<p class="price">৳90 BDT</p>
+<button onclick="order(5,90)">Order Now</button>
 </div>
 
 </div>
 
-<a class="back-btn" href="index.html">Back to Home</a>
+<a class="back" href="index.html">Back to Home</a>
+
+<script>
+function order(number,price){
+let message = "Hello CDK CNC DESIGN SELLS, I want to order 2D Door Design " + number + ". Price: " + price + " BDT.";
+window.open("https://wa.me/8801859890526?text=" + encodeURIComponent(message),"_blank");
+}
+</script>
 
 </body>
 </html>
