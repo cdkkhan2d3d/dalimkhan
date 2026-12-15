@@ -1,10 +1,11 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>2D DOOR - CDK CNC DESIGN SELLS</title>
+
 <style>
 body {
   margin: 0;
@@ -12,31 +13,40 @@ body {
   background: #f2f2f2;
   text-align: center;
 }
+
 header {
   background: #123b25;
   color: white;
   padding: 20px;
 }
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 15px;
   padding: 15px;
 }
+
 .design-item {
   background: white;
   padding: 10px;
   border-radius: 10px;
   box-shadow: 0 2px 8px #999;
 }
+
 .design-item img {
   width: 100%;
-  height: 200px;
+  height: 220px;
   object-fit: contain;
 }
-a {
+
+.design-item p {
+  font-weight: bold;
+}
+
+.view-btn, .back-btn {
   display: inline-block;
-  margin: 15px;
+  margin: 10px;
   padding: 10px 20px;
   background: #1769aa;
   color: white;
@@ -45,22 +55,50 @@ a {
 }
 </style>
 </head>
+
 <body>
 
 <header>
 <h1>2D DOOR</h1>
 <p>CDK CNC DESIGN SELLS</p>
+<p>2D CNC DOOR DESIGN COLLECTION</p>
 </header>
 
 <div class="gallery">
-<div class="design-item"><img src="2d-door-01.jpg" alt="2D Door 01"><p>Design 01</p></div>
-<div class="design-item"><img src="2d-door-02.jpg" alt="2D Door 02"><p>Design 02</p></div>
-<div class="design-item"><img src="2d-door-03.jpg" alt="2D Door 03"><p>Design 03</p></div>
-<div class="design-item"><img src="2d-door-04.jpg" alt="2D Door 04"><p>Design 04</p></div>
-<div class="design-item"><img src="2d-door-05.jpg" alt="2D Door 05"><p>Design 05</p></div>
+
+<div class="design-item">
+<img src="2d-door-01.jpg" alt="2D Door 01">
+<p>Design 01</p>
+<a class="view-btn" href="2d-door-01.jpg" target="_blank">View Design</a>
 </div>
 
-<a href="index.html">Back to Home</a>
+<div class="design-item">
+<img src="2d-door-02.jpg" alt="2D Door 02">
+<p>Design 02</p>
+<a class="view-btn" href="2d-door-02.jpg" target="_blank">View Design</a>
+</div>
+
+<div class="design-item">
+<img src="2d-door-03.jpg" alt="2D Door 03">
+<p>Design 03</p>
+<a class="view-btn" href="2d-door-03.jpg" target="_blank">View Design</a>
+</div>
+
+<div class="design-item">
+<img src="2d-door-04.jpg" alt="2D Door 04">
+<p>Design 04</p>
+<a class="view-btn" href="2d-door-04.jpg" target="_blank">View Design</a>
+</div>
+
+<div class="design-item">
+<img src="2d-door-05.jpg" alt="2D Door 05">
+<p>Design 05</p>
+<a class="view-btn" href="2d-door-05.jpg" target="_blank">View Design</a>
+</div>
+
+</div>
+
+<a class="back-btn" href="index.html">Back to Home</a>
 
 </body>
 </html>
